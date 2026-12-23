@@ -1,2 +1,3 @@
-# new-repo
+# Agile team mini project
+
 erfgkeqrihfbsrev  iohor
